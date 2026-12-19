@@ -8,7 +8,9 @@ Solvix is a full-stack, AI-powered multi-agent platform designed to bring intell
 
 Built using a modern **MERN + Microservices architecture**, Solvix combines specialized AI agents, conversational AI, Retrieval-Augmented Generation (RAG), document processing, AI-powered career tools, personalized learning roadmaps, and custom AI agent creation.
 
-The platform uses **React 19, Node.js, Express 5, MongoDB, Redis, LangChain, LangGraph, Groq, Google Gemini, Tavily, Pinecone, Stripe, Firebase, Cloudinary, and Docker** to deliver an extensible AI ecosystem.
+
+The platform uses **React 19, Node.js, Express 5, MongoDB, Redis, LangChain, LangGraph, Groq, Google Gemini, Tavily, Pinecone, Stripe, Firebase, Cloudinary, Docker, and Nginx** to deliver a modern, scalable, and extensible technology ecosystem for developers to create, publish, manage, and share technical blogs with an engaging reading experience.
+
 
 Rather than relying on a single chatbot, Solvix organizes different capabilities into specialized services and AI workflows. Users can interact with AI assistants, generate documents, analyze resumes, build portfolios, practice interviews, discover job opportunities, and create personalized learning paths from one application.
 
